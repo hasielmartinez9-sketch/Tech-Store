@@ -45,7 +45,7 @@ const translations = {
     "purchase-success": "¡Compra realizada con éxito!",
     "purchase-success-msg": "Gracias por tu compra. Te hemos enviado un correo con los detalles.",
     "order-number": "Número de orden:",
-    rights: "Distribuidora Josue - Todos los derechos reservados. Desarrollado por: Cristian Cruz, Nancy Fuentes, Justin Salmerón, Irvin Benítez, Gerardo Vigil y Alexis Arboleda",
+    rights: "Distribuidora Josue - Todos los derechos reservados. Desarrollado por: Nancy Fuentes, Justin Salmerón, Irvin Benítez, Gerardo Vigil y Alexis Arevalo",
     "add-to-cart": "Añadir al carrito",
     "remove": "Eliminar",
     "quantity": "Cantidad",
